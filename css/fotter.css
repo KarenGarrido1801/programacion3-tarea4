@@ -1,0 +1,21 @@
+footer{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    background-color: dodgerblue;
+}
+
+footer > div > ul {
+    border-left: 2px solid rgb(0, 0, 0);
+    list-style: none;
+    padding: 10px;
+}
+
+footer > div > a {
+    display: flex;
+    color: black;
+    justify-content:flex-start;
+    align-content:center;
+    text-decoration: none;
+    padding: 75px;
+}

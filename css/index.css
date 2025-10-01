@@ -1,0 +1,358 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Menu Encabezado */
+.app-header {
+    min-height: 90px;
+    background-color: rgb(1, 39, 78);
+    padding:0px 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-header > .app-header-logo {
+    color:gray;
+    display: flex;
+    align-items: flex-end;
+    justify-content:flex-end ;
+}
+
+.app-header > .app-header-logo > img {
+    width: 60px;
+    height: 60px;
+}
+
+.app-header > .app-header-logo > h2 {
+    margin:0px;
+    color:white;
+}
+
+.app-header > .app-header-logo > h2 > span {
+    color: dodgerblue;
+}
+
+.app-header > .app-header-menu {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    display:flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.app-header > .app-header-menu > li {
+    display: inline-block;
+    padding:20px 10px;
+    box-sizing:border-box;
+    border-bottom: 4px solid transparent;
+    color: white;
+}
+
+.app-header > .app-header-menu > li:hover {
+    background-color: white;
+    color: dodgerblue;
+    cursor:pointer;
+    border-bottom: 5px solid rgb(1, 39, 78);
+    border-radius: 10px;
+}
+
+.app-header > .app-header-menu > li > .app-header-menu-links {
+    color:white !important;
+    text-decoration: none;
+}
+
+.app-header > .app-header-menu > li:hover .app-header-menu-links { 
+    color:dodgerblue !important;
+}
+
+/* Menu 1 */
+.seccion-1  {
+    position: relative;
+}
+
+.seccion-1 > .div1 {
+    min-height: 50px;
+    background-color: white;
+    padding:0px 20px;
+    box-sizing: border-box;
+    
+    display:flex;
+    justify-content:center;
+    align-items: flex-end;
+}
+
+.seccion-1 > .div1 > .menu1 {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.seccion-1 > .div1 > .menu1 > li {
+    background-color: white;
+    display: inline-block;
+    color: rgb(94, 94, 94);
+    box-sizing: border-box;
+    border-bottom: 4px solid transparent;
+    margin: 15px;
+}
+
+.seccion-1 > .div1 > .menu1 > li:hover {
+    color: dodgerblue;
+    cursor:pointer;
+    border-bottom: 4px solid dodgerblue;
+}
+
+/* Menu 2 */
+.seccion-1 > .div2 {
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: center;
+}
+
+.seccion-1 > .div2 > .menu2 {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;    
+}
+
+.seccion-1 > .div2 > .menu2 > li {
+    display: inline-block;
+    color:white;
+    box-sizing: border-box;
+    border: 1px solid white ;
+    padding: 10px;
+    margin: 3px;
+}
+
+.seccion-1 > .div2 > .menu2 > li:hover {
+   background-color: white;
+   color: dodgerblue;
+   
+}
+
+/*menu desplegable*/
+#menu-desplegable {
+    position: absolute;
+    left:20%;
+    min-height: 50px;
+    background-color: white;
+    padding:10px 20px;
+    width:60%;
+    border-radius:0 0 10px 10px;
+
+    display: none;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#menu-desplegable ul {
+    list-style: none;
+}
+
+/*ocultar menus*/
+#menu-desplegable > #opciones-menu > #opciones-cuentas {
+    display: none;
+}
+
+#menu-desplegable > #opciones-menu > #opciones-tarjetas {
+    display: none;
+}
+
+#menu-desplegable > #opciones-menu > #opciones-prestamos {
+    display: none;
+}
+
+#menu-desplegable > #opciones-menu > #opciones-seguros {
+    display: none;
+}
+
+#menu-desplegable > #opciones-menu > #opciones-impuestos-servicios {
+    display: none;
+}
+
+#menu-desplegable > #opciones-menu > #opciones-atencion-cliente {
+    display: none;
+}
+
+/*mostrar menus*/
+/*menu cuentas*/
+#cuentas:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#cuentas:hover ~ #menu-desplegable > #opciones-menu > #opciones-cuentas {
+    display: block;
+}
+
+/*menu tarjetas*/
+#tarjetas:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#tarjetas:hover ~ #menu-desplegable > #opciones-menu > #opciones-tarjetas {
+    display: block;
+}
+
+/*menu prestamos*/
+#prestamos:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#prestamos:hover ~ #menu-desplegable > #opciones-menu > #opciones-prestamos {
+    display: block;
+}
+
+/*menu seguros*/
+#seguros:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#seguros:hover ~ #menu-desplegable > #opciones-menu > #opciones-seguros {
+    display: block;
+}
+
+/*menu Inpuestos y servicios*/
+#impuestos-servicios:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#impuestos-servicios:hover ~ #menu-desplegable > #opciones-menu > #opciones-impuestos-servicios {
+    display: block;
+}
+
+/*menu atencion al cliente*/
+#atencion-cliente:hover ~ #menu-desplegable {
+    display: flex;
+}
+
+#atencion-cliente:hover ~ #menu-desplegable > #opciones-menu > #opciones-atencion-cliente {
+    display: block;
+}
+/*fin menu desplegable*/
+
+.seccion-2 {
+    background-color: dodgerblue;
+    justify-items: center;
+    box-sizing: border-box;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.seccion-2 > h2 {
+    font-size: 28px;
+}
+
+.seccion-2 > .boxIcon {
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.seccion-2 > .boxIcon > div {
+    background-color: transparent;
+    max-width:150px;
+    min-height: 200px;
+
+    padding:10px 15px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.seccion-2 > .boxIcon > div > img {
+    width: 70px;
+    height: 60px;
+}
+
+
+.seccion-2 > .boxIcon > div > p {
+   text-align: center;
+   margin:10px;
+}
+
+.seccion-2 > p {
+    padding: 5px;
+    box-sizing: border-box;
+    width:90%;
+    font-size: 24px;
+    font-weight: 300;
+    text-align: center;
+}
+
+.seccion-3 {
+    padding:20px 25px;
+    box-sizing: border-box;
+    justify-items: center;
+}
+
+.seccion-3 > .boxImagen {
+    display: flex;
+    gap: 50px;
+}
+
+.seccion-3 > .boxImagen > div > img {
+    width: 300px;
+    height: 200px;
+}
+
+.seccion-3 > ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.seccion-3 > ul > li {
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    box-sizing:border-box; 
+}
+
+.seccion-4 {
+    justify-items: center;
+    margin: 35px;
+}
+
+.seccion-4 > img {
+    display: flex;
+}
+
+.banner, .banner2 {
+    width:100%;
+    overflow: hidden;
+}
+
+.banner2 {
+    background-image: url("../imagen/fotoSantoDomingo.jpeg");
+    background-position: top;
+    height:600px;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.banner2 > p {
+    width:60%;
+    font-size: 30px;
+    font-weight: 300px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    border-radius:15px;
+
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
